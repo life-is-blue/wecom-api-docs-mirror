@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T05:59:09Z",
+  "generated_at": "2026-12-12T13:24:30Z",
   "tool": "scripts/fetch_wecom_docs.py",
   "converter_version": "6",
   "strict_fetch": false,
@@ -7518,14 +7518,14 @@
         "客户联系"
       ],
       "url": "https://developer.work.weixin.qq.com/document/path/92230",
-      "sha256": "8ba5b2695bbbac67aca8c2eb1f28de5490175a020108193016a28ce716977aa9",
-      "bytes": 3250,
-      "html_sha256": "bdc00945de5444e4101bb59c380a04dcb3d04a213dbb74e856dbb9be9d0c8b61",
-      "html_bytes": 9740,
+      "sha256": "b23c1384bb1da25f2b7c7b6febd140b09b599d29bf3b69dfe0edab3a23d45f50",
+      "bytes": 3304,
+      "html_sha256": "6ed39412a97c0363de66f11118d09c6418649a748c0c480c2056ef5e7659dd05",
+      "html_bytes": 9794,
       "converter_version": "6",
       "first_seen_at": "2026-08-20T18:41:40Z",
       "last_verified_at": "2026-08-25T00:55:28Z",
-      "fetched_at": "2026-08-25T00:55:28Z",
+      "fetched_at": "2026-12-08T09:19:53Z",
       "missing_since": null,
       "fetch_failures": 0
     },
